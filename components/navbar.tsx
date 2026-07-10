@@ -59,7 +59,7 @@ export default function Navbar() {
             />
           </Link>
 
-          <Link href="/planner" className={navItemClass}>
+        <Link href="/ai-planner" className={navItemClass}>
             <span className="relative z-20 font-medium text-slate-800">
               AI Planner
             </span>
